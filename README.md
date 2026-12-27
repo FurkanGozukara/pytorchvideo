@@ -1,3 +1,49 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# PyTorchVideo: Deep Learning Library for Video Understanding
+
+**Video models, datasets and transforms for PyTorch by Meta AI, including SlowFast and X3D with pretrained weights for action recognition and detection.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/@SECourses"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the SECourses 1-click installers, files and updates from Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [facebookresearch/pytorchvideo](https://github.com/facebookresearch/pytorchvideo)
+
+PyTorchVideo is a Meta research library for models that understand video. It brings ready components, pretrained models such as SlowFast and X3D, and fast video loading and transforms.
+
+This repository is maintained exclusively for SECourses Patreon members. Two of our installers, for the IC-Light relighting app and for the earlier STAR video upscaler, install PyTorchVideo 0.1.5 as a ready wheel.
+
+## 📖 Guides on furkangozukara.com
+
+- [AI Video Generation and Animation Apps](https://furkangozukara.com/topics/ai-video/): Local and cloud AI video: Wan, FramePack, LTX, Ovi, CogVideoX, MiniMax H3, Henge video studio, talking avatars and lip sync, with 1-click installers and tutorials.
+- [How to Fix CUDA and C++ Build Errors for Python AI Apps on Windows](https://furkangozukara.com/guides/fix-cuda-cpp-build-errors-python-ai-windows/): Fix CUDA and C++ build errors in Python AI apps on Windows: set up Visual Studio, MSVC, CUDA 13.1 and 12.9.1, cuDNN, Python and PATH order the right way.
+
+## 🧩 Related SECourses apps and posts
+
+- **[IC-Light Relight Images Gradio App: 1-Click Windows, Cloud & Kaggle](https://www.patreon.com/posts/119566071)**: IC-Light from lllyasviel relights your images in an advanced Gradio app, with a second launcher that lets you set your own background. ([guide](https://furkangozukara.com/apps/ic-light-relight-images-gradio-app-1-click-windows-cloud-kaggle/))
+- **[Video & Image Upscaler Pro: STAR & SeedVR2 Movie Restoration (Legacy)](https://www.patreon.com/posts/134405610)**: SECourses Video and Image Upscaler Pro restores entire movies automatically with scene-based STAR and SeedVR2 upscaling plus batch image upscalers. ([guide](https://furkangozukara.com/apps/video-image-upscaler-pro-star-seedvr2-movie-restoration-legacy/))
+- **[SECourses Video Captioner Pro: 1-Click Video, Image & Audio Captions](https://www.patreon.com/posts/168757767)**: SECourses Video Captioner Pro captions video, images and sound, transcribes speech with Whisper and builds training datasets using 21 checkpoint variants. ([guide](https://furkangozukara.com/apps/secourses-video-captioner-pro-1-click-video-image-audio-captions/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <p align="center">
  <img width="130%" src="./.github/media/logo_horizontal_color.png" />
 </p>
